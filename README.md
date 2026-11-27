@@ -50,7 +50,7 @@
   </tr>
   <tr>
     <td align="left" valign="middle"><b>Achievements</b></td>
-    <td align="left" valign="middle" width="410"><img src="https://img.shields.io/badge/Granted%20patents-1-2b6f73?style=flat-square&amp;labelColor=30363d" alt="Granted patents: 1" /> <img src="https://img.shields.io/badge/Awards-4-2b6f73?style=flat-square&amp;labelColor=30363d" alt="Awards: 4" /></td>
+    <td align="left" valign="middle" width="410"><img src="https://img.shields.io/badge/Granted%20patents-1-2b6f73?style=flat-square&amp;labelColor=30363d" alt="Granted patents: 1" /> <img src="https://img.shields.io/badge/Awards-5-2b6f73?style=flat-square&amp;labelColor=30363d" alt="Awards: 5" /></td>
   </tr>
   <tr>
     <td align="left" valign="middle"><b>Open source</b></td>
@@ -216,7 +216,7 @@ Surface-code 양자오류정정용 **Transformer 디코더(지식증류 student 
 <div align="center">
 
 <!-- UPDATED:START -->
-<sub>📅 Last updated: 2026-10-29 (KST)</sub>
+<sub>📅 Last updated: 2026-11-27 (KST)</sub>
 <!-- UPDATED:END -->
 
 </div>
