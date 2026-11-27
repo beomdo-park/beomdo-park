@@ -50,7 +50,7 @@
   </tr>
   <tr>
     <td align="left" valign="middle"><b>Achievements</b></td>
-    <td align="left" valign="middle" width="410"><img src="https://img.shields.io/badge/Granted%20patents-1-2b6f73?style=flat-square&amp;labelColor=30363d" alt="Granted patents: 1" /> <img src="https://img.shields.io/badge/Awards-5-2b6f73?style=flat-square&amp;labelColor=30363d" alt="Awards: 5" /></td>
+    <td align="left" valign="middle" width="410"><img src="https://img.shields.io/badge/Granted%20patents-1-2b6f73?style=flat-square&amp;labelColor=30363d" alt="Granted patents: 1" /> <img src="https://img.shields.io/badge/Awards-7-2b6f73?style=flat-square&amp;labelColor=30363d" alt="Awards: 7" /></td>
   </tr>
   <tr>
     <td align="left" valign="middle"><b>Open source</b></td>
@@ -147,6 +147,8 @@ Surface-code 양자오류정정용 **Transformer 디코더(지식증류 student 
 
 ## Awards & Certifications
 
+- 🏆 **제18회 국립한밭대학교 산학연협력 Fair PBL 캡스톤디자인 경진대회 최우수상**: 양자 오류 정정을 위한 온디바이스 AI 가속기 SoC 설계 (박범도, 박준성, 장현석 공동) <sub>(2026.11.25)</sub>
+- 🏆 **한국통신학회 추계 학부 우수논문 장려상** — 프로그램 진화 기반 정수 Relay-BP의 양자 LDPC 복호 반복 수와 정확도 절충 <sub>(2026.11.20)</sub>
 - 🏆 **컴퓨터공학과 포트폴리오 경진대회 수상** — 국립한밭대학교 <sub>(2026.11)</sub>
 - 🏆 **국립한밭대학교 창의적 종합설계 경진대회 장려상**: QEC 온디바이스 AI 가속기 SoC 설계 (박범도, 박준성, 장현석 공동) <sub>(2026.10.15)</sub>
 - 📊 **데이콘 제3회 풍력발전량 예측 AI 경진대회** — 리더보드 **상위 2%** (38위 / 2,195명, private 기준) <sub>(2026.08)</sub>
