@@ -17,6 +17,8 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    env:
+      HAS_SITE_TOKEN: ${{ secrets.SITE_SYNC_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -38,3 +40,10 @@ jobs:
           else
             echo "No changes to commit."
           fi
+
+      # beomdo-site 가 이 README 를 받아 가도록 알립니다. 토큰이 없으면 건너뛰고, 사이트는 하루 한 번 스스로 확인합니다.
+      - name: Tell beomdo-site to sync
+        if: env.HAS_SITE_TOKEN == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.SITE_SYNC_TOKEN }}
+        run: gh api repos/beomdo-park/beomdo-site/dispatches -f event_type=profile-readme-updated
